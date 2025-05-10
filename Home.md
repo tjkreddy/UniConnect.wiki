@@ -6,11 +6,11 @@ Navigate through the pages to learn more about its features, architecture, and t
 
 ## Navigation
 
-*   [Project Overview](Project-Overview.md)
-*   [Features](Features.md)
-*   [Technical Stack](Technical-Stack.md)
-*   [Architecture](Architecture.md)
-*   [API Endpoints](API-Endpoints.md)
+*   [Project Overview](Project-Overview)
+*   [Features](Features)
+*   [Technical Stack](Technical-Stack)
+*   [Architecture](Architecture)
+*   [API Endpoints](API-Endpoints)
 
 ---
 *This wiki complements the [main project showcase repository](https://github.com/yourusername/uniconnect-showcase). (TODO: Update this link to your actual showcase repository)*
