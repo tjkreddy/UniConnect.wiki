@@ -13,4 +13,4 @@ Navigate through the pages to learn more about its features, architecture, and t
 *   [API Endpoints](API-Endpoints)
 
 ---
-*This wiki complements the [main project showcase repository](https://github.com/yourusername/uniconnect-showcase). (TODO: Update this link to your actual showcase repository)*
+*This wiki complements the [main project showcase repository](https://github.com/tjkreddy/UniConnect).*
